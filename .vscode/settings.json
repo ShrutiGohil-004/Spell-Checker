@@ -1,0 +1,8 @@
+{
+    "editor.quickSuggestions": {
+        "comments": "on",
+        "strings": "on"
+    },
+    "editor.suggest.preview": true,
+    "editor.suggest.localityBonus": true
+}
